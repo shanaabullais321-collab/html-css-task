@@ -1,0 +1,164 @@
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    background-color: black;
+}
+
+.navbar-menu a {
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: larger;
+}
+
+.hero {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 40px;
+    align-items: center;
+}
+
+section {
+    margin: 0%;
+}
+
+.btn-hero {
+    color: white;
+    background-color: blue;
+    font-size: larger;
+}
+
+.About {
+    text-align: center;
+    align-self: center;
+    justify-content: center;
+
+}
+
+.aboutt {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.main-div {
+    border: 1px solid white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.event-section {
+    padding: 100px;
+
+}
+
+.Event {
+    padding: 100px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.eventt {
+    border: 1px solid wheat;
+    border-radius: 10px;
+}
+
+.mainn-div {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.join-btn {
+    background-color: #0e0c34;
+    color: #4f46e5;
+    font-size: larger;
+    border-radius: 10px;
+    display: flex;
+    align-content: center;
+
+}
+
+.event-span {
+    color: #ffffff;
+    background-color: #4f46e5;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 12px;
+    width: 25%;
+    align-self: flex-start;
+    margin-bottom: 20px;
+}
+
+.reg-section {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.form {
+    color: white;
+    display: flex;
+    flex-direction: row;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    color: aliceblue;
+    padding: 10px;
+}
+
+.forms {
+    border: 1px solid white;
+    padding: 50px;
+    border-radius: 10px;
+}
+
+.form-group.but {
+    margin-top: 30px;
+}
+
+.contact {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.main-contactt {
+    color: white;
+    border: 1px solid white;
+    padding: 50px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.contactt {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    align-self: center;
+}
+
+.end {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    align-self: center;
+}
